@@ -28,5 +28,14 @@ This project performs Exploratory Data Analysis (EDA) on the Netflix dataset usi
 3. Open the notebook in Jupyter Notebook or VS Code.
 4. Run all cells.
 
+## 📂 Dataset
+This project uses the **Netflix Movies and TV Shows** dataset from Kaggle.
+
+**Dataset Source:**
+https://www.kaggle.com/datasets/imtkaggleteam/netflix
+
+**Credit:**
+Thanks to the dataset creator for making this dataset publicly available.
+
 ## 👨‍💻 Author
 Anuj Singh
