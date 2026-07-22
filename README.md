@@ -1,2 +1,32 @@
-# Netflix-Data-Analysis
-Exploratory Data Analysis (EDA) of Netflix Dataset using Python, Pandas, Matplotlib and Seaborn.
+# 🎬 Netflix Data Analysis
+
+## 📌 Project Overview
+This project performs Exploratory Data Analysis (EDA) on the Netflix dataset using Python.
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## 📊 Analysis Performed
+- Data Cleaning
+- Handling Missing Values
+- Movies vs TV Shows
+- Content Distribution
+- Ratings Analysis
+- Country-wise Analysis
+- Release Year Trends
+
+## 📁 Project Files
+- projects_netflix.ipynb – Jupyter Notebook containing the complete analysis.
+
+## 🚀 How to Run
+1. Clone this repository.
+2. Install the required Python libraries.
+3. Open the notebook in Jupyter Notebook or VS Code.
+4. Run all cells.
+
+## 👨‍💻 Author
+Anuj Singh
